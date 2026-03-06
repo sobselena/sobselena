@@ -60,7 +60,9 @@ Always excited to learn new things and work on interesting projects.
 ## 📊 Stats
 
 ### GitHub
-![sobselena's GitHub stats](https://github-readme-stats.vercel.app/api?username=sobselena&show_icons=true&theme=gruvbox)
+![](https://github-readme-stats.vercel.app/api?username=sobselena&theme=dracula&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=sobselena&theme=dracula&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=sobselena&theme=dracula&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
 ### Codewars
 [![Codewars](https://www.codewars.com/users/sobselena/badges/large)](https://www.codewars.com/users/sobselena)
