@@ -5,7 +5,7 @@ My main stack: **JavaScript / TypeScript / React / Next.js**.
 
 ---
 
-## 📞👂🏻 Socials
+## 📞 Socials
 [![Discord](https://img.shields.io/badge/Discord-%23333A45.svg?style=for-the-badge&logo=discord&logoColor=%23EC4899&labelColor=333A45)](https://discordapp.com/users/sobselena)  [![Email](https://img.shields.io/badge/Email-%23333A45.svg?style=for-the-badge&logo=gmail&logoColor=%23EC4899&labelColor=333A45)](mailto:pochuvalovzakhar37@gmail.com)  [![Telegram](https://img.shields.io/badge/Telegram-%23333A45.svg?style=for-the-badge&logo=telegram&logoColor=%23EC4899&labelColor=333A45)](https://t.me/sobselena)  
 
 ---
