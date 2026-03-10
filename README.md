@@ -3,8 +3,6 @@
 I'm a frontend developer who loves building modern and user-friendly web applications.  
 My main stack: **JavaScript / TypeScript / React / Next.js**.  
 
-[![My CV](https://img.shields.io/badge/My_CV_😊-%23333A45.svg?style=for-the-badge&logo=&logoColor=%23EC4899&labelColor=333A45)](src/CV.md)
-
 ---
 
 ## 📞👂🏻 Socials
